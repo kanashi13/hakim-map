@@ -1,0 +1,6 @@
+{
+  "name": "اطلس سه‌بعدی دانشگاه حکیم سبزواری",
+  "description": "سامانه جامع جغرافیایی، ماکت سه‌بعدی معماری، هواشناسی زنده، کیفیت هوا و مسیریابی هوشمند پردیس اصلی دانشگاه حکیم سبزواری (توحیدشهر، سبزوار).",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
