@@ -5,7 +5,7 @@ import path from 'path';
 import { defineConfig } from 'vite';
 
 // نام ریپو را اینجا نگه دارید تا در deploy به GitHub Pages درست کار کند
-const REPO_NAME = 'hakim-map-pro';
+const REPO_NAME = 'hakim-map';
 
 export default defineConfig(({ command }) => {
   const base = command === 'build' ? `/${REPO_NAME}/` : '/';
