@@ -6,6 +6,8 @@ import type {
   RouteEdge,
   RouteNode,
 } from '../types/campus';
+const asset = (p: string) =>
+  `${import.meta.env.BASE_URL}${p.replace(/^\//, '')}`;
 
 /**
  * Verified main campus center of Hakim Sabzevari University
@@ -23,7 +25,7 @@ export const HSU_CENTER = {
   timezone: 'Asia/Tehran',
 };
 
-export const OFFICIAL_MAP_IMAGE = '/assets/campus/hsu_official_map.jpg';
+export const OFFICIAL_MAP_IMAGE = asset('assets/campus/hsu_official_map.jpg');
 
 /**
  * Rotated affine georeference solved via least-squares fit against 13 verified
@@ -169,7 +171,7 @@ export const CAMPUS_LOCATIONS: CampusLocation[] = [
     roofColor: '#60a5fa',
     wallTone: 'slate-glass',
     routeNodeId: 'n_eng',
-    photoUrl: '/assets/campus/hsu_promenade.jpg',
+    photoUrl: asset('assets/campus/hsu_promenade.jpg'),
     photoCaption: 'ورودی و نمای آجری محور دانشکده‌ها',
     exactLatLng: [36.30101, 57.680382],
     featured: true,
@@ -265,7 +267,7 @@ export const CAMPUS_LOCATIONS: CampusLocation[] = [
     roofColor: '#e879f9',
     wallTone: 'travertine',
     routeNodeId: 'n_sciences',
-    photoUrl: '/assets/campus/hsu_promenade.jpg',
+    photoUrl: asset('assets/campus/hsu_promenade.jpg'),
     photoCaption: 'راهروی ورودی آجری مجتمع‌های آموزشی',
     exactLatLng: [36.298748, 57.680142],
     featured: true,
@@ -296,7 +298,7 @@ export const CAMPUS_LOCATIONS: CampusLocation[] = [
     roofColor: '#38bdf8',
     wallTone: 'travertine',
     routeNodeId: 'n_hum',
-    photoUrl: '/assets/campus/hsu_promenade.jpg',
+    photoUrl: asset('assets/campus/hsu_promenade.jpg'),
     photoCaption: 'ورودی و پل ارتباطی مجتمع آموزشی علوم انسانی',
     exactLatLng: [36.298671, 57.682223],
     featured: true,
@@ -324,7 +326,7 @@ export const CAMPUS_LOCATIONS: CampusLocation[] = [
     roofColor: '#991b1b',
     wallTone: 'travertine',
     routeNodeId: 'n_dining',
-    photoUrl: '/assets/campus/hsu_dining.jpg',
+    photoUrl: asset('assets/campus/hsu_dining.jpg'),
     photoCaption: 'تصویر واقعی سردر و پلکان غذاخوری مرکزی دانشگاه حکیم سبزواری',
     exactLatLng: [36.299743, 57.678404],
     featured: true,
@@ -350,7 +352,7 @@ export const CAMPUS_LOCATIONS: CampusLocation[] = [
     roofColor: '#475569',
     wallTone: 'travertine',
     routeNodeId: 'n_admin',
-    photoUrl: '/assets/campus/hsu_admin.jpg',
+    photoUrl: asset('assets/campus/hsu_admin.jpg'),
     photoCaption: 'نمای واقعی سازمان مرکزی و صحن سنگ‌فرش مقابل آن',
     exactLatLng: [36.29788, 57.67862],
     featured: true,
@@ -423,7 +425,7 @@ export const CAMPUS_LOCATIONS: CampusLocation[] = [
     roofColor: '#14b8a6',
     wallTone: 'travertine',
     routeNodeId: 'n_mosque',
-    photoUrl: '/assets/campus/hsu_mosque.jpg',
+    photoUrl: asset('assets/campus/hsu_mosque.jpg'),
     photoCaption: 'تصویر واقعی سردر دوپایه‌ای و گنبد فیروزه‌ای مسجد دانشگاه',
     exactLatLng: [36.29588, 57.67798],
     featured: true,
@@ -543,7 +545,7 @@ export const CAMPUS_LOCATIONS: CampusLocation[] = [
     roofColor: '#475569',
     wallTone: 'travertine',
     routeNodeId: 'n_pardisan',
-    photoUrl: '/assets/campus/hsu_park.jpg',
+    photoUrl: asset('assets/campus/hsu_park.jpg'),
     photoCaption: 'معبر درخت‌کاری‌شده و نمای غذاخوری پردیسان دانشگاه',
     exactLatLng: [36.29687, 57.68278],
   }),
@@ -568,7 +570,7 @@ export const CAMPUS_LOCATIONS: CampusLocation[] = [
     roofColor: '#7c2d12',
     wallTone: 'brick',
     routeNodeId: 'n_eastgate',
-    photoUrl: '/assets/campus/hsu_east_gate.jpg',
+    photoUrl: asset('assets/campus/hsu_east_gate.jpg'),
     photoCaption: 'تصویر واقعی سردر آجری ورودی شرقی از جاده سبزوار - طبس',
     exactLatLng: [36.29732, 57.68362],
     featured: true,
